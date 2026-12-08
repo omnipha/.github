@@ -2,7 +2,7 @@
 
 **Full Linux on phones.** Omnipha turns used phones into general-purpose Linux computers: agent hosts (Claude Code, Codex, OpenClaw, Hermes), home servers, 3D-printer drivers, NAS nodes, camera and sensor platforms. A used 100-Euro phone with 4-8 GB RAM, 128 GB storage, display, battery, cameras and sensors replaces a 400-Euro SBC build.
 
-Built on mainline Linux and Nura (postmarketOS) packaging, but centralized, CI-first, and agent-friendly.
+Debian is the Omnipha image standard from 2026-12-08. The existing postmarketOS/Alpine pmbootstrap and APKBUILD tooling is the old transition path; Omnipha Debian packaging and a Debian image builder do not yet exist. No finished Debian image is claimed. The kernel is chosen per device. [Distribution decision](https://github.com/omnipha/agents/blob/main/docs/bringup-direction.md).
 
 Intended setups, from agent hosts to Home Assistant nodes, wall displays and printer hosts, are cataloged in [USE_CASES.md](USE_CASES.md). Entries there are ideas until device evidence says otherwise.
 
@@ -11,7 +11,7 @@ Intended setups, from agent hosts to Home Assistant nodes, wall displays and pri
 | Repository | Purpose |
 |---|---|
 | [`ports`](https://github.com/omnipha/ports) | [Browse devices](https://github.com/omnipha/ports/blob/main/DEVICES.md): machine-readable status, packages, evidence, contribution entry |
-| [`builder`](https://github.com/omnipha/builder) | Build tool (pmbootstrap fork): server profiles, SSH key injection, headless CI mode |
+| [`builder`](https://github.com/omnipha/builder) | Existing build tool (pmbootstrap fork, old transition path); not a Debian image builder |
 | [`images`](https://github.com/omnipha/images) | Image definitions; build/release workflow remains in progress |
 | [`linux-<soc>`](https://github.com/orgs/omnipha/repositories) | Shared SoC kernel tracking or mirror, per-repo source policy |
 | [`pmaports-mirror`](https://github.com/omnipha/pmaports-mirror) | Read-only bot mirror of upstream pmaports |

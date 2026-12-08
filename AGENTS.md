@@ -19,7 +19,8 @@ This repository holds org-wide conventions. Other omnipha repos inherit from her
 
 ## Machine-readable facts
 - Org: omnipha. Owner: sprintberlin (Gregor Sprint).
-- Build tool: `builder` (pmbootstrap fork). Device packages: `ports`. Images: `images`.
+- Debian is the image standard from 2026-12-08; the existing `builder` (pmbootstrap fork) and `ports` APKBUILDs are the old postmarketOS/Alpine transition path. Omnipha Debian packaging and a Debian image builder do not yet exist; do not claim a finished Debian image. See `omnipha/agents` `docs/bringup-direction.md`.
+- Existing device packages: `ports`. Image definitions: `images`.
 - Wanted future phone UI stack: `deck` (shell, forked from phosh), `keel` (compositor, forked from phoc), `rudder` (keyboard, forked from stevia). Source repos exist; binaries, packages and any device install still use the upstream names until rename and integration are measured. Do not describe phosh/phoc/stevia as already replaced, and do not drop those names from existing records. Details: `omnipha/agents` `docs/target-stack.md`.
 - Device database: `ports/devices/<codename>/device.yaml` — source of truth for device status.
 
