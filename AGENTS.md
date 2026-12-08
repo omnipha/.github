@@ -20,6 +20,7 @@ This repository holds org-wide conventions. Other omnipha repos inherit from her
 ## Machine-readable facts
 - Org: omnipha. Owner: sprintberlin (Gregor Sprint).
 - Build tool: `builder` (pmbootstrap fork). Device packages: `ports`. Images: `images`.
+- Wanted future phone UI stack: `deck` (shell, forked from phosh), `keel` (compositor, forked from phoc), `rudder` (keyboard, forked from stevia). Source repos exist; binaries, packages and any device install still use the upstream names until rename and integration are measured. Do not describe phosh/phoc/stevia as already replaced, and do not drop those names from existing records. Details: `omnipha/agents` `docs/target-stack.md`.
 - Device database: `ports/devices/<codename>/device.yaml` — source of truth for device status.
 
 - Discovery: `ports/DEVICES.md` (generated) and `ports/devices.json`; `device.yaml` is canonical. A package or validated image.yaml is not a release; `release.status` and evidence decide availability.

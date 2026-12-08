@@ -15,11 +15,14 @@ Intended setups, from agent hosts to Home Assistant nodes, wall displays and pri
 | [`images`](https://github.com/omnipha/images) | Image definitions; build/release workflow remains in progress |
 | [`linux-<soc>`](https://github.com/orgs/omnipha/repositories) | Shared SoC kernel tracking or mirror, per-repo source policy |
 | [`pmaports-mirror`](https://github.com/omnipha/pmaports-mirror) | Read-only bot mirror of upstream pmaports |
+| [`deck`](https://github.com/omnipha/deck) | Wanted future phone shell (phosh fork). Source imported; binary, package and installs still named `phosh` |
+| [`keel`](https://github.com/omnipha/keel) | Wanted future phone compositor (phoc fork). Source imported; binary, package and installs still named `phoc` |
+| [`rudder`](https://github.com/omnipha/rudder) | Wanted future on-screen keyboard (stevia fork). Source imported; binary and package still named `phosh-osk-stevia` |
 | [`recipes`](https://github.com/omnipha/recipes) | Composable application recipes (Home Assistant, agent-host, Klipper, etc.) and `omnipha.yaml` spec |
 
 ## How to contribute
 
-Humans and AI agents are both welcome. Start with the [device catalog](https://github.com/omnipha/ports/blob/main/DEVICES.md) and [contribution guide](https://github.com/omnipha/ports/blob/main/CONTRIBUTING.md). A listed device or package is **not** an installable Omnipha image. Device issues and measured tests live in a `device-<vendor>-<codename>` repo when a port is active; other models remain searchable in `ports`. Image builds and downloads require a separately verified release gate. No device PR automatically builds a flashable image today.
+Humans and AI agents are both welcome. Start with the [device catalog](https://github.com/omnipha/ports/blob/main/DEVICES.md) and [contribution guide](https://github.com/omnipha/ports/blob/main/CONTRIBUTING.md). deck, keel and rudder are the wanted future phone UI stack, not a shipped one: their source is present, their builds and packages still use the upstream names, and no device is thereby running them. A listed device or package is **not** an installable Omnipha image. Device issues and measured tests live in a `device-<vendor>-<codename>` repo when a port is active; other models remain searchable in `ports`. Image builds and downloads require a separately verified release gate. No device PR automatically builds a flashable image today.
 
 ## Kernel policy
 
