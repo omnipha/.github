@@ -13,7 +13,13 @@ Intended setups, from agent hosts to Home Assistant nodes, wall displays and pri
 | [`ports`](https://github.com/omnipha/ports) | [Browse devices](https://github.com/omnipha/ports/blob/main/DEVICES.md): machine-readable status, packages, evidence, contribution entry |
 | [`builder`](https://github.com/omnipha/builder) | Existing build tool (pmbootstrap fork, old transition path); not a Debian image builder |
 | [`images`](https://github.com/omnipha/images) | Image definitions; build/release workflow remains in progress |
-| [`linux-<soc>`](https://github.com/orgs/omnipha/repositories) | Shared SoC kernel tracking or mirror, per-repo source policy |
+| [`linux-samsung-s10-exynos9820`](https://github.com/omnipha/linux-samsung-s10-exynos9820) | Exynos 9820: Galaxy S10 and S10+ |
+| [`linux-samsung-s20-note20-exynos990`](https://github.com/omnipha/linux-samsung-s20-note20-exynos990) | Exynos 990: Galaxy S20 and Note20 |
+| [`linux-samsung-s21-exynos2100`](https://github.com/omnipha/linux-samsung-s21-exynos2100) | Exynos 2100: Galaxy S21 Ultra |
+| [`linux-qualcomm-sm8350`](https://github.com/omnipha/linux-qualcomm-sm8350) | Snapdragon 888: OnePlus 9 Pro, Xiaomi Mi 11 |
+| [`linux-qualcomm-sm8450`](https://github.com/omnipha/linux-qualcomm-sm8450) | Snapdragon 8 Gen 1: realme GT 2 Pro |
+| [`linux-qualcomm-sm7635`](https://github.com/omnipha/linux-qualcomm-sm7635) | Snapdragon 7s Gen 3: Nothing Phone (3a) Pro |
+| [`linux-mediatek-mt6855`](https://github.com/omnipha/linux-mediatek-mt6855) | Dimensity 7025: Cubot KingKong 11 |
 | [`pmaports-mirror`](https://github.com/omnipha/pmaports-mirror) | Read-only bot mirror of upstream pmaports |
 | [`deck`](https://github.com/omnipha/deck) | Wanted future phone shell (phosh fork). Source imported; binary, package and installs still named `phosh` |
 | [`keel`](https://github.com/omnipha/keel) | Wanted future phone compositor (phoc fork). Source imported; binary, package and installs still named `phoc` |
