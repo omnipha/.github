@@ -3,7 +3,7 @@
 This repository holds org-wide conventions. Other omnipha repos inherit from here.
 
 ## What lives here
-- `README.md` — org profile (rendered on github.com/omnipha)
+- `profile/README.md` — org profile (rendered on github.com/omnipha); `README.md` — repo readme with the full repository map
 - `USE_CASES.md` — intended-use catalog; the only copy, with `idea` / `tested` / `released` status
 - `CONTRIBUTING.md` — contribution rules for humans and AI agents
 - `ISSUE_TEMPLATE/` — issue templates (device support request, bug, image request)
