@@ -54,7 +54,10 @@ We share kernel work by processor family and add a device tree for each phone. A
 | 📱 | Samsung Galaxy S10 / S10+ · Exynos 9820 | [Kernel & device status](https://github.com/omnipha/linux-samsung-s10-exynos9820#-devices) |
 | 📱 | Samsung Galaxy S20 / Note20 · Exynos 990 | [Kernel repository](https://github.com/omnipha/linux-samsung-s20-note20-exynos990) |
 | 📱 | Samsung Galaxy S21 Ultra · Exynos 2100 | [Kernel repository](https://github.com/omnipha/linux-samsung-s21-exynos2100) |
-| 📱 | OnePlus 9 Pro · Snapdragon 888 | [Kernel repository](https://github.com/omnipha/linux-qualcomm-sm8350) |
+| 📱 | OnePlus 9 Pro / Xiaomi Mi 11 · Snapdragon 888 | [Kernel & device status](https://github.com/omnipha/linux-qualcomm-sm8350#-devices) |
+| 📱 | realme GT 2 Pro · Snapdragon 8 Gen 1 | [Kernel & device status](https://github.com/omnipha/linux-qualcomm-sm8450#-devices) |
+| 📱 | Nothing Phone (3a) Pro · Snapdragon 7s Gen 3 | [Kernel & device status](https://github.com/omnipha/linux-qualcomm-sm7635#-devices) |
+| 📱 | Cubot KingKong 11 · Dimensity 7025 | [Kernel & device status](https://github.com/omnipha/linux-mediatek-mt6855#-devices) |
 | 📱 | More devices and processors | [All Omnipha repositories](https://github.com/orgs/omnipha/repositories) · [Device catalog](https://github.com/omnipha/ports/blob/main/DEVICES.md) |
 
 ## 🧭 Explore
